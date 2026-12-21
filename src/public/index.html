@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="uk" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Schematica</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-logo" viewBox="0 0 24 24"><circle cx="12" cy="12" r="2.4" fill="currentColor"/><circle cx="12" cy="4" r="1.6" fill="currentColor"/><circle cx="12" cy="20" r="1.6" fill="currentColor"/><circle cx="4" cy="12" r="1.6" fill="currentColor"/><circle cx="20" cy="12" r="1.6" fill="currentColor"/><path d="M12 6.2v3.4M12 14.4v3.4M6.2 12h3.4M14.4 12h3.4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></symbol>
+    <symbol id="i-undo" viewBox="0 0 24 24"><path d="M9 14 4 9l5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 9h10a6 6 0 0 1 0 12h-3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-redo" viewBox="0 0 24 24"><path d="m15 14 5-5-5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 9H10a6 6 0 0 0 0 12h3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-save" viewBox="0 0 24 24"><path d="M5 3h11l3 3v15H5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M8 3v6h7V3M8 21v-7h8v7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+    <symbol id="i-export" viewBox="0 0 24 24"><path d="M12 3v12m0-12 4 4m-4-4L8 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 14v5a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-import" viewBox="0 0 24 24"><path d="M12 15V3m0 12 4-4m-4 4-4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 14v5a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-fit" viewBox="0 0 24 24"><path d="M4 9V5a1 1 0 0 1 1-1h4M20 9V5a1 1 0 0 0-1-1h-4M4 15v4a1 1 0 0 0 1 1h4M20 15v4a1 1 0 0 1-1 1h-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-theme" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-settings" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M19.4 15a1.6 1.6 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.6 1.6 0 0 0-1.8-.3 1.6 1.6 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1A1.6 1.6 0 0 0 9 19.4a1.6 1.6 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.6 1.6 0 0 0 .3-1.8 1.6 1.6 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1A1.6 1.6 0 0 0 4.6 9a1.6 1.6 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.6 1.6 0 0 0 1.8.3H9a1.6 1.6 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.6 1.6 0 0 0 1 1.5 1.6 1.6 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.6 1.6 0 0 0-.3 1.8V9a1.6 1.6 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.6 1.6 0 0 0-1.5 1z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m16.5 16.5 4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-select" viewBox="0 0 24 24"><path d="M5 3l14 8-6 1.5L10 19z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+    <symbol id="i-category" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+    <symbol id="i-topic" viewBox="0 0 24 24"><path d="M20 12l-8 8-9-9V4h7z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="7.5" cy="7.5" r="1.5" fill="currentColor"/></symbol>
+    <symbol id="i-description" viewBox="0 0 24 24"><path d="M5 4h14M5 9h14M5 14h10M5 19h7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-attachment" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="8.5" cy="9.5" r="1.8" fill="currentColor"/><path d="M4 17l5-5 3.5 3.5L16 12l4 4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1.5 1.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1.5-1.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-align" viewBox="0 0 24 24"><path d="M4 6h16M4 12h10M4 18h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-back" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  </defs>
+</svg>
+
+<div id="app">
+  <header class="topbar">
+    <div class="topbar-left">
+      <div class="brand">
+        <span class="brand-mark"><svg><use href="#i-logo"/></svg></span>
+        <span class="brand-name">Schematica</span>
+      </div>
+      <div class="project-crumb" id="projectCrumb">—</div>
+    </div>
+    <div class="topbar-center">
+      <div class="tb-group">
+        <button class="tb-btn" id="btnUndo" title="Скасувати (Ctrl+Z)"><svg><use href="#i-undo"/></svg><span class="tb-label" data-i18n="undo">Скасувати</span></button>
+        <button class="tb-btn" id="btnRedo" title="Повторити (Ctrl+Y)"><svg><use href="#i-redo"/></svg><span class="tb-label" data-i18n="redo">Повторити</span></button>
+      </div>
+      <div class="tb-group">
+        <button class="tb-btn" id="btnSave" title="Зберегти (Ctrl+S)"><svg><use href="#i-save"/></svg><span class="tb-label" data-i18n="save">Зберегти</span></button>
+        <button class="tb-btn" id="btnExport" title="Експорт"><svg><use href="#i-export"/></svg><span class="tb-label" data-i18n="export">Експорт</span></button>
+        <button class="tb-btn" id="btnImport" title="Імпорт"><svg><use href="#i-import"/></svg><span class="tb-label" data-i18n="import">Імпорт</span></button>
+      </div>
+      <div class="tb-group zoom-group">
+        <button class="tb-btn icon-only" id="btnZoomOut" title="Віддалити"><svg><use href="#i-minus"/></svg></button>
+        <span class="zoom-label" id="zoomLabel">100%</span>
+        <button class="tb-btn icon-only" id="btnZoomIn" title="Наблизити"><svg><use href="#i-plus"/></svg></button>
+        <button class="tb-btn icon-only" id="btnZoomFit" title="За екраном"><svg><use href="#i-fit"/></svg></button>
+      </div>
+      <div class="tb-group">
+        <button class="tb-btn icon-only" id="btnTheme" title="Тема"><svg><use href="#i-theme"/></svg></button>
+      </div>
+    </div>
+    <div class="topbar-right">
+      <label class="search-wrap">
+        <svg class="search-icon"><use href="#i-search"/></svg>
+        <input class="search-box" id="searchBox" type="text" placeholder="Пошук..." data-i18n-placeholder="search">
+      </label>
+      <button class="tb-btn icon-only" id="btnTemplates" title="Шаблони"><svg><use href="#i-category"/></svg></button>
+      <button class="tb-btn icon-only" id="btnAI" title="ІІ-помічник"><svg><use href="#i-logo"/></svg></button>
+      <button class="tb-btn icon-only" id="btnHistory" title="Історія"><svg><use href="#i-undo"/></svg></button>
+      <button class="tb-btn icon-only" id="btnFocus" title="Фокус (F)"><svg><use href="#i-fit"/></svg></button>
+      <button class="tb-btn icon-only" id="btnSettings" title="Налаштування"><svg><use href="#i-settings"/></svg></button>
+    </div>
+  </header>
+
+  <div class="main">
+    <aside class="sidebar-left">
+      <div class="panel-section grow">
+        <div class="panel-head">
+          <div class="panel-title" data-i18n="projects">Проєкти</div>
+          <button class="mini-btn" id="btnNewProject" title="Новий проєкт"><svg><use href="#i-plus"/></svg></button>
+        </div>
+        <div class="project-list" id="projectList"></div>
+      </div>
+      <div class="panel-section grow">
+        <div class="panel-head">
+          <div class="panel-title" data-i18n="navigation">Навігація</div>
+        </div>
+        <div class="breadcrumb" id="breadcrumb"></div>
+        <div class="nav-list" id="navList"></div>
+      </div>
+    </aside>
+
+    <section class="canvas-wrap">
+      <div class="canvas-toolbar">
+        <button class="ct-btn active" id="toolSelect" title="Виділення"><svg><use href="#i-select"/></svg><span data-i18n="toolSelect">Виділення</span></button>
+        <button class="ct-btn" id="toolCategory" title="Категорія"><svg><use href="#i-category"/></svg><span data-i18n="toolCategory">Категорія</span></button>
+        <button class="ct-btn" id="toolTopic" title="Тема"><svg><use href="#i-topic"/></svg><span data-i18n="toolTopic">Тема</span></button>
+        <button class="ct-btn" id="toolDescription" title="Опис"><svg><use href="#i-description"/></svg><span data-i18n="toolDescription">Опис</span></button>
+        <button class="ct-btn" id="toolAttachment" title="Доповнення"><svg><use href="#i-attachment"/></svg><span data-i18n="toolAttachment">Доповнення</span></button>
+        <button class="ct-btn" id="toolConnect" title="Зв'язок"><svg><use href="#i-link"/></svg><span data-i18n="toolConnect">Зв'язок</span></button>
+        <div class="ct-sep"></div>
+        <button class="ct-btn" id="toolAlign" title="Вирівняти"><svg><use href="#i-align"/></svg><span data-i18n="align">Вирівняти</span></button>
+        <button class="ct-btn danger" id="toolDelete" title="Видалити"><svg><use href="#i-trash"/></svg><span data-i18n="delete">Видалити</span></button>
+        <div class="ct-sep"></div>
+        <button class="ct-btn" id="toolLayout" title="Розкладка"><svg><use href="#i-fit"/></svg><span data-i18n="layout">Розкладка</span></button>
+        <button class="ct-btn" id="toolGroup" title="Група"><svg><use href="#i-category"/></svg><span data-i18n="group">Група</span></button>
+        <div class="ct-sep"></div>
+        <button class="ct-btn active" id="levelCurrent" title="Поточний рівень"><span data-i18n="levelCurrent">Рівень</span></button>
+        <button class="ct-btn" id="levelAll" title="Усі рівні"><span data-i18n="levelAll">Усі рівні</span></button>
+      </div>
+      <div class="canvas-container" id="canvasContainer">
+        <canvas id="canvas"></canvas>
+        <div class="canvas-empty" id="canvasEmpty"></div>
+        <div class="hint" id="hint"></div>
+        <div class="zoom-badge" id="zoomBadge">100%</div>
+        <div class="legend" id="legend"></div>
+        <div class="legend-filters" id="legendFilters">
+          <div class="lf-group" id="lfStatus"></div>
+          <div class="lf-group" id="lfPriority"></div>
+          <button class="lf-clear" id="lfClear" title="Скинути фільтри" hidden>×</button>
+        </div>
+        <div class="table-view" id="tableView" hidden>
+          <div class="table-head">
+            <div class="table-title" data-i18n="tableView">Таблиця</div>
+            <button class="mini-btn" id="tableClose"><svg><use href="#i-close"/></svg></button>
+          </div>
+          <div class="table-scroll">
+            <table>
+              <thead><tr>
+                <th data-sort="title" data-i18n="title">Назва</th>
+                <th data-sort="type" data-i18n="type">Тип</th>
+                <th data-sort="status" data-i18n="status">Статус</th>
+                <th data-sort="priority" data-i18n="priority">Пріоритет</th>
+                <th data-sort="due" data-i18n="deadline">Дедлайн</th>
+                <th data-sort="tags" data-i18n="tags">Теги</th>
+              </tr></thead>
+              <tbody id="tableBody"></tbody>
+            </table>
+          </div>
+        </div>
+        <div class="fab" id="fab">
+          <button class="fab-main" id="fabMain" title="Швидкі дії"><svg><use href="#i-plus"/></svg></button>
+          <div class="fab-menu" id="fabMenu" hidden>
+            <button class="fab-item" data-type="category"><svg><use href="#i-category"/></svg><span data-i18n="toolCategory">Категорія</span></button>
+            <button class="fab-item" data-type="topic"><svg><use href="#i-topic"/></svg><span data-i18n="toolTopic">Тема</span></button>
+            <button class="fab-item" data-type="description"><svg><use href="#i-description"/></svg><span data-i18n="toolDescription">Опис</span></button>
+            <button class="fab-item" data-type="attachment"><svg><use href="#i-attachment"/></svg><span data-i18n="toolAttachment">Доповнення</span></button>
+          </div>
+        </div>
+        <div class="resizer resizer-left" id="resizerLeft"></div>
+        <div class="resizer resizer-right" id="resizerRight"></div>
+      </div>
+    </section>
+
+    <aside class="sidebar-right">
+      <div class="panel-section grow">
+        <div class="panel-head">
+          <div class="panel-title" data-i18n="properties">Властивості</div>
+        </div>
+        <div id="propertiesPanel" class="properties-panel"></div>
+      </div>
+      <div class="panel-section">
+        <div class="panel-head">
+          <div class="panel-title" data-i18n="related">Пов'язані</div>
+        </div>
+        <div id="relatedPanel" class="related-panel"></div>
+      </div>
+    </aside>
+  </div>
+</div>
+
+<!-- Command palette -->
+<div class="palette-backdrop" id="paletteBackdrop" hidden>
+  <div class="palette">
+    <div class="palette-head">
+      <svg><use href="#i-search"/></svg>
+      <input id="paletteInput" type="text" placeholder="Команда або пошук..." autocomplete="off">
+    </div>
+    <div class="palette-list" id="paletteList"></div>
+  </div>
+</div>
+
+<!-- Context menu -->
+<div class="context-menu" id="contextMenu" hidden></div>
+
+<!-- Modal -->
+<div class="modal-backdrop" id="modalBackdrop" hidden>
+  <div class="modal" id="modal">
+    <div class="modal-header"><span id="modalHeader"></span><button class="icon-btn" id="modalClose"><svg><use href="#i-close"/></svg></button></div>
+    <div class="modal-body" id="modalBody"></div>
+    <div class="modal-footer" id="modalFooter"></div>
+  </div>
+</div>
+
+<!-- Settings drawer -->
+<div class="drawer" id="settingsDrawer" hidden>
+  <div class="drawer-header">
+    <span data-i18n="settings">Налаштування</span>
+    <button class="icon-btn" id="btnCloseSettings"><svg><use href="#i-close"/></svg></button>
+  </div>
+  <div class="drawer-body" id="settingsBody"></div>
+</div>
+
+<script src="js/i18n.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/canvas.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+{
+  "name": "schematica",
+  "version": "1.0.1",
+  "description": "Schematica - візуальне створення та організація схем ідей",
+  "main": "main.js",
+  "author": "Schematica",
+  "license": "MIT"
+}
