@@ -1,21 +1,75 @@
-MIT License
+# Schematica Freeware License
 
-Copyright (c) 2026 Schematica
+**Copyright (c) 2026 XShadowCoreSX. All rights reserved.**
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+This license applies to the Schematica software, including its source code, compiled versions, graphical interface, documentation, assets, and other materials distributed as part of the project.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+## 1. Permission to Use
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+Permission is granted to any individual to:
+
+- Download Schematica free of charge.
+- Install and use Schematica for personal, educational, and non-commercial purposes.
+- Use Schematica without purchasing a license or subscription.
+- Keep personal backups of the original, unmodified software.
+
+## 2. Restrictions
+
+Without prior written permission from the copyright holder, you may NOT:
+
+- Sell Schematica or any part of it.
+- Charge money for access to, distribution of, or use of Schematica.
+- Modify, adapt, translate, or create derivative works based on Schematica.
+- Distribute modified or derivative versions of Schematica.
+- Rebrand, rename, or present Schematica as your own software.
+- Remove, alter, or conceal copyright notices or author attribution.
+- Use the source code or other project materials to create or distribute a competing product based on Schematica.
+
+## 3. Redistribution
+
+You may redistribute the original, unmodified version of Schematica free of charge, provided that:
+
+- The original copyright notice is preserved.
+- This license is included with the distributed copy.
+- No additional restrictions are imposed on the original software.
+- The redistribution does not imply that you are the original author or official developer.
+
+Paid distribution, bundling Schematica with paid products, or charging for access to it is prohibited without written permission.
+
+## 4. Ownership and Copyright
+
+Schematica remains the intellectual property of **XShadowCoreSX**.
+
+This license does not transfer ownership, copyright, or any other intellectual property rights to users.
+
+All rights not expressly granted under this license are reserved by the copyright holder.
+
+## 5. Third-Party Components
+
+Schematica may contain third-party libraries, tools, or assets distributed under separate licenses.
+
+Those components remain subject to their respective licenses and terms. This license does not override or replace third-party licensing terms.
+
+## 6. Termination
+
+Any violation of the restrictions in this license automatically terminates the permissions granted to the violating user.
+
+Continued use or distribution after termination is not permitted unless permission is restored by the copyright holder.
+
+## 7. Disclaimer of Warranty
+
+Schematica is provided "AS IS", without warranty of any kind, express or implied.
+
+The copyright holder is not liable for any damages, data loss, or other issues arising from the use or inability to use the software, to the maximum extent permitted by applicable law.
+
+## 8. Permission Requests
+
+For permissions not granted by this license, including commercial use, modification, redistribution of modified versions, or other special arrangements, contact the copyright holder:
+
+**Author:** XShadowCoreSX
+
+Written permission must be obtained before carrying out any activity restricted by this license.
+
+---
+
+**Schematica — Free to Use, Protected by Its Author.**
